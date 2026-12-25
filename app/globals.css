@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+.app-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #3e3f4b transparent;
+}
+
+.app-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.app-scroll::-webkit-scrollbar-track {
+  background: transparent;
+  border-left: 1px solid #2d2d30;
+}
+
+.app-scroll::-webkit-scrollbar-thumb {
+  background: #3e3f4b;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 0.15s;
+}
+
+.app-scroll:hover::-webkit-scrollbar-thumb {
+  background: #10a37f;
+  background-clip: padding-box;
+}
+
+.app-scroll::-webkit-scrollbar-thumb:hover,
+.app-scroll::-webkit-scrollbar-thumb:active {
+  background: #4ade80;
+  background-clip: padding-box;
+}
+
+.app-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.app-scroll:hover {
+  scrollbar-color: #10a37f transparent;
+}
