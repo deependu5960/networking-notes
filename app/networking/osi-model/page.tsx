@@ -1199,12 +1199,12 @@ export default function OsiModelPage() {
         </section>
 
         <footer className="mt-8 flex flex-col gap-4 border-t border-[#2d2d30] pt-8 md:flex-row md:items-center md:justify-between">
-          <Link href="/networking" className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#2d2d30] px-5 py-3 font-semibold text-[#c5c5d2] transition hover:border-[#10a37f] hover:text-white"><span aria-hidden="true">←</span> Back to Networking</Link>
+          <Link href="/networking/introduction" className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#2d2d30] px-5 py-3 font-semibold text-[#c5c5d2] transition hover:border-[#10a37f] hover:text-white"><span aria-hidden="true">←</span> Back to introduction</Link>
           <div className="text-center md:text-right">
             <p className="text-xs font-bold uppercase tracking-widest text-[#8e8ea0]">Up next</p>
-            <p className="mt-1 text-sm text-[#c5c5d2]">TCP/IP model and data flow</p>
+            <p className="mt-1 text-sm text-[#c5c5d2]">IP addresses (IPv4 & IPv6)</p>
           </div>
-          <Link href="/networking/tcp-ip-model" className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#4ade80] px-6 py-3 font-bold text-zinc-950 transition hover:bg-[#22c55e] active:bg-[#16a34a]">Next module <span aria-hidden="true">→</span></Link>
+          <Link href="/networking/ip-addressing" className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#4ade80] px-6 py-3 font-bold text-zinc-950 transition hover:bg-[#22c55e] active:bg-[#16a34a]">Next module <span aria-hidden="true">→</span></Link>
         </footer>
       </div>
     </div>

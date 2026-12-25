@@ -940,15 +940,15 @@ export default function ArpIcmpPage() {
         </section>
 
         <footer className="mt-8 flex flex-col gap-4 border-t border-[#2d2d30] pt-8 md:flex-row md:items-center md:justify-between">
-          <Link href="/networking" className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#2d2d30] px-5 py-3 font-semibold text-[#c5c5d2] transition hover:border-[#10a37f] hover:text-white">
-            <span aria-hidden="true">←</span> Back to Networking
+          <Link href="/networking/subnetting" className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#2d2d30] px-5 py-3 font-semibold text-[#c5c5d2] transition hover:border-[#10a37f] hover:text-white">
+            <span aria-hidden="true">←</span> Back to subnetting
           </Link>
           <div className="text-center md:text-right">
             <p className="text-xs font-bold uppercase tracking-widest text-[#8e8ea0]">Up next</p>
-            <p className="mt-1 text-sm text-[#c5c5d2]">Adjust the link when the next module is ready</p>
+            <p className="mt-1 text-sm text-[#c5c5d2]">Routing & switching</p>
           </div>
-          <Link href="/networking" className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#4ade80] px-6 py-3 font-bold text-zinc-950 transition hover:bg-[#22c55e] active:bg-[#16a34a]">
-            Networking hub <span aria-hidden="true">→</span>
+          <Link href="/networking/routing-switching" className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#4ade80] px-6 py-3 font-bold text-zinc-950 transition hover:bg-[#22c55e] active:bg-[#16a34a]">
+            Next module <span aria-hidden="true">→</span>
           </Link>
         </footer>
       </div>
